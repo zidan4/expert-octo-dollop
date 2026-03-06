@@ -1,0 +1,10 @@
+import ctypes
+import random
+import time
+import sys
+
+user32 = ctypes.windll.user32
+kernel32 = ctypes.windll.kernel32
+keystrokes = 0
+mouse_clicks = 0
+double_clicks = 0
